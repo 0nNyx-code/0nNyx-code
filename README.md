@@ -26,7 +26,6 @@ Games, chess engines and terminal art — shipped from **Planet Earth** 🌍, us
 - 🤖 I tinker with **AI & agents** — `Bgoxcs.AI.SI`
 - 🖥️ My terminal is my canvas — animated fetch tools, ASCII rain, system monitors
 - 🌱 Open-source lover — everything I learn, I publish
-- ⚡ Motto: ***"lari, lompat, tempel, ulangi"*** — run, jump, stick, repeat 🏃💨
 
 > 🎯 **Now:** polishing **PARKOUR//ZERO v3** — 4.5×-detailed assets, cinematic menu, arm64 APK.
 
@@ -38,7 +37,7 @@ Games, chess engines and terminal art — shipped from **Planet Earth** 🌍, us
 
 <img src="https://skillicons.dev/icons?i=cpp,rust,python,typescript,javascript,html,css,linux,bash,git,githubactions,nodejs,android&perrow=7" alt="tech stack"/>
 
-</div>
+</di
 
 ---
 
