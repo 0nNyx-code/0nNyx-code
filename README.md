@@ -1,90 +1,108 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e97,100:08f7fe&height=190&section=header&text=0nNyx&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=The%20Great%20GosGila%20%C2%B7%20Earth&descAlignY=60&descSize=16" alt="0nNyx — The Great GosGila · Earth"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff2e97,100:08f7fe&height=210&section=header&text=0nNyx&fontSize=64&fontColor=ffffff&desc=THE%20GREAT%20GOSGILA%20%C2%B7%20Z-CORP%20%C2%B7%20EARTH&descAlignY=62&descSize=15" alt="0nNyx — The Great GosGila · Z-CORP · Earth"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=22&duration=2800&pause=700&color=08F7FE&center=true&vCenter=true&width=640&lines=Game+Developer+%E2%80%A2+AI+Tinkerer;C%2B%2B+%E2%80%A2+Rust+%E2%80%A2+TypeScript+%E2%80%A2+Go;Linux+%26+Termux+Native+%E2%80%A2+Open+Source;Z-CORP+Campus+Trials%3A+RUNNING+%F0%9F%8F%83" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=20&duration=2600&pause=600&color=08F7FE&center=true&vCenter=true&width=680&lines=GAME+DEV+%E2%80%A2+AI+TINKERER+%E2%80%A2+CHESS+ENGINEER;C%2B%2B+%E2%80%A2+RUST+%E2%80%A2+TYPESCRIPT+%E2%80%A2+GO;TERMINAL+NATIVE+%E2%80%A2+BUILT+ON+TERMUX+%F0%9F%90%A7;Z-CORP+CAMPUS+TRIALS%3A+RUNNING+%F0%9F%8F%83" alt="typing"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=0nNyx-code&style=flat-square&color=ff2e97&label=PROFILE+VIEWS" alt="profile views"/>
-<img src="https://img.shields.io/badge/Location-Earth%20%F0%9F%8C%8D-08f7fe?style=flat-square" alt="Earth"/>
-<img src="https://img.shields.io/badge/Made%20in-Termux%20%2B%20Sandbox-ff2e97?style=flat-square" alt="Made in Termux"/>
+<img src="https://img.shields.io/badge/LOCATION-EARTH%20%F0%9F%8C%8D-08f7fe?style=flat-square&labelColor=0d1117" alt="earth"/>
+<img src="https://img.shields.io/badge/STATUS-RUNNING-ff2e97?style=flat-square&labelColor=0d1117" alt="status"/>
 
 </div>
 
----
+```text
+ ██████╗ ███╗   ██╗███╗   ██╗██╗   ██╗██╗  ██╗
+██╔═████╗████╗  ██║████╗  ██║╚██╗ ██╔╝╚██╗██╔╝
+██║██╔██║██╔██╗ ██║██╔██╗ ██║ ╚████╔╝  ╚███╔╝
+████╔╝██║██║╚██╗██║██║╚██╗██║  ╚██╔╝   ██╔██╗
+╚██████╔╝██║ ╚████║██║ ╚████║   ██║   ██╔╝ ██╗
+ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝
 
-## 🌍 `whoami`
+ Z-CORP OS v9.999 ── boot [OK] · neural link [OK] · mercy [NOT_FOUND]
+ $ whoami → 0nNyx. games, chess engines & terminal art. straight from Termux.
+```
 
-Hey — I'm **0nNyx**, a.k.a. **The Great GosGila** 👑.
-Games, chess engines and terminal art — shipped from **Planet Earth** 🌍, usually straight from **Termux** 🐧.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0nNyx-code/0nNyx-code/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0nNyx-code/0nNyx-code/output/github-contribution-grid-snake.svg">
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/0nNyx-code/0nNyx-code/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</p>
 
-- 🎮 I ship **playable games to Android** — C++/raylib GLES3, Rust/Bevy/macroquad, Three.js
-- ♟️ I write **chess engines** by hand — EPICX Chess (cinematic, Rust + Bevy) & Agent Chess (vitrine glass)
-- 🤖 I tinker with **AI & agents** — `Bgoxcs.AI.SI`
-- 🖥️ My terminal is my canvas — animated fetch tools, ASCII rain, system monitors
-- 🌱 Open-source lover — everything I learn, I publish
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/wordmark?username=0nNyx-code&theme=cyber&label=0nNyx" alt="3D wordmark" width="720"/>
+</p>
 
-> 🎯 **Now:** polishing **PARKOUR//ZERO v3** — 4.5×-detailed assets, cinematic menu, arm64 APK.
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=0nNyx-code&theme=boot" alt="terminal dashboard" width="860"/>
+</p>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=0nNyx-code&theme=cyber&style=jet" alt="jet contribution heatmap" width="860"/>
+</p>
 
-## 🛠️ Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,rust,python,typescript,javascript,html,css,linux,bash,git,githubactions,nodejs,android&perrow=7" alt="tech stack"/>
-
-</di
-
----
-
-## 🚀 Featured Builds
-
-| | Project | What it is | Stack |
-|---|---|---|---|
-| 🏃 | [**parkour-fps**](https://github.com/0nNyx-code/parkour-fps) | **PARKOUR//ZERO** — cyberparkour FPS: *lari, lompat, tempel, ulangi* · 8 trials · WebGL2 + arm64 APK | C++20 · raylib GLES3 |
-| ♟️ | [**epicx-chess**](https://github.com/0nNyx-code/epicx-chess) | **EPICX Chess** — native cinematic chess, APK built by GitHub Actions | Rust · Bevy 0.20 |
-| 🌌 | [**realm-ultra**](https://github.com/0nNyx-code/realm-ultra) | **Realm Ultra** — open-world voxel game, packaged offline for Android | Three.js |
-| 🎌 | [**ayun**](https://github.com/0nNyx-code/ayun) | **AYUN** — one-thumb swing game, APK auto-built | Rust · macroquad |
-| ⌨️ | [**agent-chess**](https://github.com/0nNyx-code/agent-chess) | **Agent Chess** — vitrine-glass chess, hand-coded engine | HTML · JS |
-| ⛏️ | [**minerust**](https://github.com/0nNyx-code/minerust) | **Minerust** — NolModal Tech × Bagus Dev | Rust |
-| 🖥️ | [**gophetch**](https://github.com/0nNyx-code/gophetch) · [**fetch**](https://github.com/0nNyx-code/fetch) | Terminal monitors & animated 3D ASCII fetch | Go · Rust |
-
----
-
-## 📊 Telemetry
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=0nNyx-code&show_icons=true&hide_border=true&bg_color=0d1117&title_color=08f7fe&icon_color=ff2e97&text_color=c9d1d9&include_all_commits=true" alt="github stats" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=0nNyx-code&hide_border=true&background=0d1117&stroke=08f7fe&ring=ff2e97&fire=ff2e97&currStreakLabel=08f7fe&currStreakNum=ff2e97&sideLabels=c9d1d9&dates=c9d1d9&sideNums=08f7fe" alt="streak" height="165"/>
+</p>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=0nNyx-code&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0nNyx-code&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="top languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com/?user=0nNyx-code&theme=radical&hide_border=true" alt="streak stats"/>
-
+  <img src="https://skillicons.dev/icons?i=cpp,rust,ts,go,linux,bash,git,githubactions,nodejs,android,python,html&perrow=6" alt="tech stack"/>
 </div>
 
----
+> [!TIP]
+> File classified ada di bawah — <kbd>click</kbd> <kbd>the</kbd> <kbd>summary</kbd> untuk buka. 😼
 
-## 🐍 Contribution Snake
+<details>
+<summary><b>📂 CLASSIFIED FILES — selected builds</b></summary>
+<br>
 
-<div align="center">
+| | Build | Stack |
+|---|---|---|
+| 🏃 | [PARKOUR//ZERO](https://github.com/0nNyx-code/parkour-fps) — cyberparkour FPS · 8 trials · WebGL2 + arm64 APK | C++20 · raylib |
+| ♟️ | [EPICX CHESS](https://github.com/0nNyx-code/epicx-chess) — native cinematic chess | Rust · Bevy |
+| 🌌 | [REALM ULTRA](https://github.com/0nNyx-code/realm-ultra) — open-world voxel, offline APK | Three.js |
+| 🎌 | [AYUN](https://github.com/0nNyx-code/ayun) — game ayunan satu jempol | Rust · macroquad |
+| ⌨️ | [AGENT CHESS](https://github.com/0nNyx-code/agent-chess) — vitrine-glass chess, hand-coded engine | HTML · JS |
+| 🖥️ | [gophetch](https://github.com/0nNyx-code/gophetch) · [fetch](https://github.com/0nNyx-code/fetch) — terminal monitor & 3D ASCII fetch | Go · Rust |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0nNyx-code/0nNyx-code/output/github-contribution-grid-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/0nNyx-code/0nNyx-code/output/github-contribution-grid-snake.svg">
-</picture>
+</details>
 
-</div>
+<details>
+<summary><b>🛠️ HOW THIS PROFILE IS BUILT — the 9999× tech</b></summary>
+<br>
 
----
+Jarang yang tahu semua trik ini:
 
-<div align="center">
+- **capsule-render `venom`** — header/footer SVG animatif, bukan gambar statis
+- **readme-typing-svg** — animasi ketikan pakai SMIL di dalam SVG
+- **figlet ANSI Shadow** — banner ASCII murni: nol network request, render selamanya
+- **`<picture>` + `prefers-color-scheme`** — ular contribution ikut tema gelap/terang *pembaca*; GitHub merendernya jadi `<themed-picture>`
+- **insight-terminal-ascii** — dashboard statistik gaya terminal, cukup embed satu URL
+- **GitSkins** — wordmark 3D + heatmap game `jet` dari data GitHub asli, **tanpa workflow**
+- **`<details>`** — markdown di dalamnya hidup kalau ada baris kosong setelah `</summary>`
+- **`> [!TIP]`** alert + `<kbd>` keycaps — fitur markdown GitHub yang jarang dipakai
+- **snake.yml** — GitHub Action yang men-commit SVG ular ke branch `output` tiap hari
 
-<i>Stay curious. Keep creating.</i> ✦
+```mermaid
+flowchart LR
+  A[📱 termux] -->|commit| B[github actions]
+  B --> C[🐍 snake svg]
+  B --> D[🏗️ apk build]
+  B --> E[📊 svg cards]
+```
 
-**0nNyx GosGila** · Earth · `Bgoxcs.AI.SI`
+</details>
 
-</div>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="random dev quote"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff2e97,100:08f7fe&height=130&section=footer&text=%2F%2F%20END%20OF%20TRANSMISSION%20%2F%2F&fontSize=18&fontColor=ffffff" alt="footer"/>
+</p>
